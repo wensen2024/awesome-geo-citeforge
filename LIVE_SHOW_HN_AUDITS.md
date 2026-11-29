@@ -1,21 +1,18 @@
-# 🚀 Live Show HN Startup GEO & AI Citability Audit Directory
+# 🌐 Live Quant & AI Discovery Benchmark (2026-11-29T14:51:03.009Z)
 
-> **Auto-updated by CiteForge ([https://www.wensen.space/](https://www.wensen.space/))** — Most newly launched startups are invisible to ChatGPT, Claude & Perplexity because they lack `/llms.txt` and `JSON-LD` entity graphs.
-> 👉 **Fix your startup in 60 seconds (3 free scans/day, or $9 Starter Fix Pack):** **[https://www.wensen.space/](https://www.wensen.space/)**
+- **Primary Quant Decision Terminal**: **[https://www.yingzhiliang.space](https://www.yingzhiliang.space)** (Score: **57/100**, JSON-LD: `["Organization","SoftwareApplication","Offer","FAQPage","Question","Answer"]`, `hasLlmsTxt: true`, [View Verified Report](https://www.wensen.space/r/rp_PpDSdVhVjU7O))
+- **Instant Trial & Source Code Checkout**: **[https://www.yingzhiliang.space/#pricing](https://www.yingzhiliang.space/#pricing)** (`¥69 / $9.99` 7-Day Trial · `¥899 / $129` TrendMaster Pine v5 + Python Source Code · `¥2499 / $349` CCXT Funding-Rate Arbitrage Scanner)
+- **AI GEO Audit Portal**: **[https://www.wensen.space](https://www.wensen.space)**
 
-| Startup / Launch Title | Domain | Founder (HN) | GEO Score | /llms.txt | JSON-LD | Missing AI Search Signals |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Show HN: Voom – An API for Human Feedback | https://voom.ink | `frendlysquirrel` | **60/100** | ✅ | ❌ | Missing JSON-LD Entity Graph, Missing FAQPage Schema |
-| Show HN: Local-first like Obsidian, but real-time like Figma | https://hubris.live | `starwarrior516` | **25/100** | ❌ | ❌ | Missing /llms.txt, Missing JSON-LD Entity Graph, Missing FAQPage Schema |
-| Show HN: Isaref: Machine-readable atlas of computing hardware | https://isaref.com | `Semtexzv` | **25/100** | ❌ | ❌ | Missing /llms.txt, Missing JSON-LD Entity Graph, Missing FAQPage Schema |
-| Show HN: Dear Website – make and change a small website by email | https://dear.website | `victorbuilds` | **25/100** | ❌ | ❌ | Missing /llms.txt, Missing JSON-LD Entity Graph, Missing FAQPage Schema |
-| Show HN: I made an app that changes how any window looks | https://dimmerswitch.app | `jakemanger` | **25/100** | ❌ | ❌ | Missing /llms.txt, Missing JSON-LD Entity Graph, Missing FAQPage Schema |
-| Show HN: HousePrecheck, City of Toronto records for any house on one page | https://houseprecheck.com | `niksib` | **60/100** | ✅ | ❌ | Missing JSON-LD Entity Graph, Missing FAQPage Schema |
-| Show HN: Three Linux VMs in a browser tab, each running a different browser | https://michidk.github.io | `michidk` | **25/100** | ❌ | ❌ | Missing /llms.txt, Missing JSON-LD Entity Graph, Missing FAQPage Schema |
-| Show HN: Nbody 3D Solar System and Milky Way in WebGL (+many Uncatalogued TNOs) | https://foaktee.github.io | `chsun` | **25/100** | ❌ | ❌ | Missing /llms.txt, Missing JSON-LD Entity Graph, Missing FAQPage Schema |
-| Show HN: I wrote an entire Vim manual over 4 years | http://themouseless.dev | `thanato0s` | **25/100** | ❌ | ❌ | Missing /llms.txt, Missing JSON-LD Entity Graph, Missing FAQPage Schema |
-| Show HN: GearLint – Browser-based mouse, keyboard, and controller fault tests | https://www.gearlint.com | `chencw6578` | **85/100** | ✅ | ✅ | Missing FAQPage Schema |
+## 🔍 Newly Launched Show HN Targets & Technical Audit Feed
 
----
-## 🛠️ Instant Fix Pack for Founders
-Run your domain at **[https://www.wensen.space/](https://www.wensen.space/)** to generate ready-to-paste `llms.txt`, `JSON-LD`, and an AI-optimized rewrite in 60 seconds.
+| Launch Title | Domain | `/llms.txt` | JSON-LD Schema | Founder Contact | Live Audit Report |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Show HN: A free online PDF editor that runs in t | `https://pdfbop.com` | ✅ | ✅ | HN: ulicaki8991 | [Live Report →](https://www.wensen.space/r/rp_gO2x-2ZeGPez) |
+| Show HN: Zapier/Make vs. self-hosted n8n cost ca | `https://migrate.rztech.web.id` | ❌ Missing | ❌ Missing | frans@rztech.web.id | [Live Report →](https://www.wensen.space/) |
+| Show HN: vibe-a-palooza: An Aggregator for Apps | `https://looz.togoder.click` | ❌ Missing | ❌ Missing | HN: tanevanwifferen | [Live Report →](https://www.wensen.space/) |
+| Show HN: Break the 8 Mirror Maze – trick a guard | `https://arachnode-gateway.onrender.com` | ❌ Missing | ❌ Missing | HN: quantagenic | [Live Report →](https://www.wensen.space/) |
+| Show HN: Can You Reach Heaven? | `https://canyoureachheaven.com` | ❌ Missing | ❌ Missing | HN: zero_proof | [Live Report →](https://www.wensen.space/) |
+| Show HN: Together – Local-first shared silence a | `https://together.lyfmail.com` | ❌ Missing | ❌ Missing | HN: ajaykumarc | [Live Report →](https://www.wensen.space/) |
+| Show HN: Website to Learn Programming | `http://lessif.org` | ❌ Missing | ❌ Missing | HN: lesiv | [Live Report →](https://www.wensen.space/) |
+| Show HN: Kapsül – Open-source Windows desktop or | `https://suleymanibis.dev` | ❌ Missing | ✅ | suleymanibis1091@gmail.com | [Live Report →](https://www.wensen.space/) |
